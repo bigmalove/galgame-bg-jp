@@ -1,17 +1,17 @@
 # 内置图包·日式学园
 
-galgame 界面插件内置背景图包（16 个场景，2K webp）。
+galgame 界面插件内置背景图包（30 个场景，2K webp）。
 
 ## 场景清单
 
-教室、走廊、天台、校门口、体育馆、图书馆、保健室、社团活动室、学生会室、放学路、樱花道、神社、夏日祭、海边、便利店、车站
+教室、走廊、天台、校门口、体育馆、图书馆、保健室、社团活动室、学生会室、放学路、樱花道、神社、夏日祭、海边、便利店、车站、卧室、音乐室、美术室、实验室、食堂、泳池、操场、河堤、游戏厅、水族馆、天文台、温泉、公交站、电车内
 
 ## 在插件中使用
 
 资源管理器 → 导入 → 内置背景图包，或手动「导入远程链接JSON」填入：
 
 ```
-https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.2/remote_assets.json
+https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.1.0/remote_assets.json
 ```
 
 ## 许可证

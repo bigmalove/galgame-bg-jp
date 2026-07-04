@@ -1,0 +1,104 @@
+{
+  "packageName": "内置图包·日式学园",
+  "version": "1.0.0",
+  "style": "jp",
+  "exportDate": "2026-07-04T09:34:19.444Z",
+  "backgrounds": [
+    {
+      "sceneName": "教室",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E6%95%99%E5%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E6%95%99%E5%AE%A4.webp",
+      "file": "backgrounds/教室.webp"
+    },
+    {
+      "sceneName": "走廊",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E8%B5%B0%E5%BB%8A.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E8%B5%B0%E5%BB%8A.webp",
+      "file": "backgrounds/走廊.webp"
+    },
+    {
+      "sceneName": "天台",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E5%A4%A9%E5%8F%B0.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E5%A4%A9%E5%8F%B0.webp",
+      "file": "backgrounds/天台.webp"
+    },
+    {
+      "sceneName": "校门口",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E6%A0%A1%E9%97%A8%E5%8F%A3.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E6%A0%A1%E9%97%A8%E5%8F%A3.webp",
+      "file": "backgrounds/校门口.webp"
+    },
+    {
+      "sceneName": "体育馆",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E4%BD%93%E8%82%B2%E9%A6%86.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E4%BD%93%E8%82%B2%E9%A6%86.webp",
+      "file": "backgrounds/体育馆.webp"
+    },
+    {
+      "sceneName": "图书馆",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E5%9B%BE%E4%B9%A6%E9%A6%86.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E5%9B%BE%E4%B9%A6%E9%A6%86.webp",
+      "file": "backgrounds/图书馆.webp"
+    },
+    {
+      "sceneName": "保健室",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E4%BF%9D%E5%81%A5%E5%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E4%BF%9D%E5%81%A5%E5%AE%A4.webp",
+      "file": "backgrounds/保健室.webp"
+    },
+    {
+      "sceneName": "社团活动室",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E7%A4%BE%E5%9B%A2%E6%B4%BB%E5%8A%A8%E5%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E7%A4%BE%E5%9B%A2%E6%B4%BB%E5%8A%A8%E5%AE%A4.webp",
+      "file": "backgrounds/社团活动室.webp"
+    },
+    {
+      "sceneName": "学生会室",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E5%AD%A6%E7%94%9F%E4%BC%9A%E5%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E5%AD%A6%E7%94%9F%E4%BC%9A%E5%AE%A4.webp",
+      "file": "backgrounds/学生会室.webp"
+    },
+    {
+      "sceneName": "放学路",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E6%94%BE%E5%AD%A6%E8%B7%AF.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E6%94%BE%E5%AD%A6%E8%B7%AF.webp",
+      "file": "backgrounds/放学路.webp"
+    },
+    {
+      "sceneName": "樱花道",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E6%A8%B1%E8%8A%B1%E9%81%93.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E6%A8%B1%E8%8A%B1%E9%81%93.webp",
+      "file": "backgrounds/樱花道.webp"
+    },
+    {
+      "sceneName": "神社",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E7%A5%9E%E7%A4%BE.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E7%A5%9E%E7%A4%BE.webp",
+      "file": "backgrounds/神社.webp"
+    },
+    {
+      "sceneName": "夏日祭",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E5%A4%8F%E6%97%A5%E7%A5%AD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E5%A4%8F%E6%97%A5%E7%A5%AD.webp",
+      "file": "backgrounds/夏日祭.webp"
+    },
+    {
+      "sceneName": "海边",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E6%B5%B7%E8%BE%B9.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E6%B5%B7%E8%BE%B9.webp",
+      "file": "backgrounds/海边.webp"
+    },
+    {
+      "sceneName": "便利店",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E4%BE%BF%E5%88%A9%E5%BA%97.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E4%BE%BF%E5%88%A9%E5%BA%97.webp",
+      "file": "backgrounds/便利店.webp"
+    },
+    {
+      "sceneName": "车站",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/backgrounds/%E8%BD%A6%E7%AB%99.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.0.0/thumbs/%E8%BD%A6%E7%AB%99.webp",
+      "file": "backgrounds/车站.webp"
+    }
+  ]
+}

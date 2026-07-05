@@ -1,6 +1,6 @@
 {
   "packageName": "内置图包·日式学园",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "style": "jp",
   "exportDate": "2026-07-04T11:13:56.702Z",
   "backgrounds": [
@@ -187,95 +187,725 @@
   ],
   "sprites": [
     {
-      "characterId": "学园少女",
+      "characterId": "元气双马尾",
       "expression": "嘲讽",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E5%98%B2%E8%AE%BD.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E5%98%B2%E8%AE%BD.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E5%98%B2%E8%AE%BD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E5%98%B2%E8%AE%BD.webp",
       "template": true
     },
     {
-      "characterId": "学园少女",
+      "characterId": "元气双马尾",
       "expression": "大笑",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E5%A4%A7%E7%AC%91.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E5%A4%A7%E7%AC%91.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E5%A4%A7%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E5%A4%A7%E7%AC%91.webp",
       "template": true
     },
     {
-      "characterId": "学园少女",
+      "characterId": "元气双马尾",
       "expression": "害羞",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E5%AE%B3%E7%BE%9E.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E5%AE%B3%E7%BE%9E.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E5%AE%B3%E7%BE%9E.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E5%AE%B3%E7%BE%9E.webp",
       "template": true
     },
     {
-      "characterId": "学园少女",
+      "characterId": "元气双马尾",
       "expression": "微笑",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E5%BE%AE%E7%AC%91.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E5%BE%AE%E7%AC%91.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E5%BE%AE%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E5%BE%AE%E7%AC%91.webp",
       "template": true
     },
     {
-      "characterId": "学园少女",
+      "characterId": "元气双马尾",
       "expression": "思考",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E6%80%9D%E8%80%83.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E6%80%9D%E8%80%83.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E6%80%9D%E8%80%83.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E6%80%9D%E8%80%83.webp",
       "template": true
     },
     {
-      "characterId": "学园少女",
+      "characterId": "元气双马尾",
       "expression": "惊讶",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E6%83%8A%E8%AE%B6.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E6%83%8A%E8%AE%B6.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E6%83%8A%E8%AE%B6.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E6%83%8A%E8%AE%B6.webp",
       "template": true
     },
     {
-      "characterId": "学园少女",
+      "characterId": "元气双马尾",
       "expression": "搞怪",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E6%90%9E%E6%80%AA.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E6%90%9E%E6%80%AA.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E6%90%9E%E6%80%AA.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E6%90%9E%E6%80%AA.webp",
       "template": true
     },
     {
-      "characterId": "学园少女",
+      "characterId": "元气双马尾",
       "expression": "生气",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E7%94%9F%E6%B0%94.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E7%94%9F%E6%B0%94.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E7%94%9F%E6%B0%94.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E7%94%9F%E6%B0%94.webp",
       "template": true
     },
     {
-      "characterId": "学园少女",
+      "characterId": "元气双马尾",
       "expression": "难过",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E9%9A%BE%E8%BF%87.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E9%9A%BE%E8%BF%87.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E9%9A%BE%E8%BF%87.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E9%9A%BE%E8%BF%87.webp",
       "template": true
     },
     {
-      "characterId": "学园少女",
+      "characterId": "元气双马尾",
       "expression": "默认",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E5%AD%A6%E5%9B%AD%E5%B0%91%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E5%85%83%E6%B0%94%E5%8F%8C%E9%A9%AC%E5%B0%BE_%E9%BB%98%E8%AE%A4.webp",
+      "template": true
+    },
+    {
+      "characterId": "栗发温柔学妹",
+      "expression": "嘲讽",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E5%98%B2%E8%AE%BD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E5%98%B2%E8%AE%BD.webp",
+      "template": true
+    },
+    {
+      "characterId": "栗发温柔学妹",
+      "expression": "大笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E5%A4%A7%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E5%A4%A7%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "栗发温柔学妹",
+      "expression": "害羞",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E5%AE%B3%E7%BE%9E.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E5%AE%B3%E7%BE%9E.webp",
+      "template": true
+    },
+    {
+      "characterId": "栗发温柔学妹",
+      "expression": "微笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E5%BE%AE%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E5%BE%AE%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "栗发温柔学妹",
+      "expression": "思考",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E6%80%9D%E8%80%83.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E6%80%9D%E8%80%83.webp",
+      "template": true
+    },
+    {
+      "characterId": "栗发温柔学妹",
+      "expression": "惊讶",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E6%83%8A%E8%AE%B6.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E6%83%8A%E8%AE%B6.webp",
+      "template": true
+    },
+    {
+      "characterId": "栗发温柔学妹",
+      "expression": "搞怪",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E6%90%9E%E6%80%AA.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E6%90%9E%E6%80%AA.webp",
+      "template": true
+    },
+    {
+      "characterId": "栗发温柔学妹",
+      "expression": "生气",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E7%94%9F%E6%B0%94.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E7%94%9F%E6%B0%94.webp",
+      "template": true
+    },
+    {
+      "characterId": "栗发温柔学妹",
+      "expression": "难过",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E9%9A%BE%E8%BF%87.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E9%9A%BE%E8%BF%87.webp",
+      "template": true
+    },
+    {
+      "characterId": "栗发温柔学妹",
+      "expression": "默认",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E6%A0%97%E5%8F%91%E6%B8%A9%E6%9F%94%E5%AD%A6%E5%A6%B9_%E9%BB%98%E8%AE%A4.webp",
+      "template": true
+    },
+    {
+      "characterId": "眼镜文学少女",
+      "expression": "嘲讽",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E5%98%B2%E8%AE%BD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E5%98%B2%E8%AE%BD.webp",
+      "template": true
+    },
+    {
+      "characterId": "眼镜文学少女",
+      "expression": "大笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E5%A4%A7%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E5%A4%A7%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "眼镜文学少女",
+      "expression": "害羞",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E5%AE%B3%E7%BE%9E.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E5%AE%B3%E7%BE%9E.webp",
+      "template": true
+    },
+    {
+      "characterId": "眼镜文学少女",
+      "expression": "微笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E5%BE%AE%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E5%BE%AE%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "眼镜文学少女",
+      "expression": "思考",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E6%80%9D%E8%80%83.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E6%80%9D%E8%80%83.webp",
+      "template": true
+    },
+    {
+      "characterId": "眼镜文学少女",
+      "expression": "惊讶",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E6%83%8A%E8%AE%B6.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E6%83%8A%E8%AE%B6.webp",
+      "template": true
+    },
+    {
+      "characterId": "眼镜文学少女",
+      "expression": "搞怪",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E6%90%9E%E6%80%AA.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E6%90%9E%E6%80%AA.webp",
+      "template": true
+    },
+    {
+      "characterId": "眼镜文学少女",
+      "expression": "生气",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E7%94%9F%E6%B0%94.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E7%94%9F%E6%B0%94.webp",
+      "template": true
+    },
+    {
+      "characterId": "眼镜文学少女",
+      "expression": "难过",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E9%9A%BE%E8%BF%87.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E9%9A%BE%E8%BF%87.webp",
+      "template": true
+    },
+    {
+      "characterId": "眼镜文学少女",
+      "expression": "默认",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%9C%BC%E9%95%9C%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
+      "template": true
+    },
+    {
+      "characterId": "粉发艺术少女",
+      "expression": "嘲讽",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E5%98%B2%E8%AE%BD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E5%98%B2%E8%AE%BD.webp",
+      "template": true
+    },
+    {
+      "characterId": "粉发艺术少女",
+      "expression": "大笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E5%A4%A7%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E5%A4%A7%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "粉发艺术少女",
+      "expression": "害羞",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E5%AE%B3%E7%BE%9E.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E5%AE%B3%E7%BE%9E.webp",
+      "template": true
+    },
+    {
+      "characterId": "粉发艺术少女",
+      "expression": "微笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E5%BE%AE%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E5%BE%AE%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "粉发艺术少女",
+      "expression": "思考",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E6%80%9D%E8%80%83.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E6%80%9D%E8%80%83.webp",
+      "template": true
+    },
+    {
+      "characterId": "粉发艺术少女",
+      "expression": "惊讶",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E6%83%8A%E8%AE%B6.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E6%83%8A%E8%AE%B6.webp",
+      "template": true
+    },
+    {
+      "characterId": "粉发艺术少女",
+      "expression": "搞怪",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E6%90%9E%E6%80%AA.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E6%90%9E%E6%80%AA.webp",
+      "template": true
+    },
+    {
+      "characterId": "粉发艺术少女",
+      "expression": "生气",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E7%94%9F%E6%B0%94.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E7%94%9F%E6%B0%94.webp",
+      "template": true
+    },
+    {
+      "characterId": "粉发艺术少女",
+      "expression": "难过",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E9%9A%BE%E8%BF%87.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E9%9A%BE%E8%BF%87.webp",
+      "template": true
+    },
+    {
+      "characterId": "粉发艺术少女",
+      "expression": "默认",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E7%B2%89%E5%8F%91%E8%89%BA%E6%9C%AF%E5%B0%91%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
       "template": true
     },
     {
       "characterId": "路人",
       "expression": "默认",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E8%B7%AF%E4%BA%BA_%E9%BB%98%E8%AE%A4.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E8%B7%AF%E4%BA%BA_%E9%BB%98%E8%AE%A4.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E8%B7%AF%E4%BA%BA_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E8%B7%AF%E4%BA%BA_%E9%BB%98%E8%AE%A4.webp",
       "template": false
     },
     {
       "characterId": "路人女",
       "expression": "默认",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E8%B7%AF%E4%BA%BA%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E8%B7%AF%E4%BA%BA%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E8%B7%AF%E4%BA%BA%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E8%B7%AF%E4%BA%BA%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
       "template": false
     },
     {
       "characterId": "路人男",
       "expression": "默认",
-      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprites/%E8%B7%AF%E4%BA%BA%E7%94%B7_%E9%BB%98%E8%AE%A4.webp",
-      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.2.0/sprite-thumbs/%E8%B7%AF%E4%BA%BA%E7%94%B7_%E9%BB%98%E8%AE%A4.webp",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E8%B7%AF%E4%BA%BA%E7%94%B7_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E8%B7%AF%E4%BA%BA%E7%94%B7_%E9%BB%98%E8%AE%A4.webp",
       "template": false
+    },
+    {
+      "characterId": "金发大小姐",
+      "expression": "嘲讽",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E5%98%B2%E8%AE%BD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E5%98%B2%E8%AE%BD.webp",
+      "template": true
+    },
+    {
+      "characterId": "金发大小姐",
+      "expression": "大笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E5%A4%A7%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E5%A4%A7%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "金发大小姐",
+      "expression": "害羞",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E5%AE%B3%E7%BE%9E.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E5%AE%B3%E7%BE%9E.webp",
+      "template": true
+    },
+    {
+      "characterId": "金发大小姐",
+      "expression": "微笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E5%BE%AE%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E5%BE%AE%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "金发大小姐",
+      "expression": "思考",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E6%80%9D%E8%80%83.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E6%80%9D%E8%80%83.webp",
+      "template": true
+    },
+    {
+      "characterId": "金发大小姐",
+      "expression": "惊讶",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E6%83%8A%E8%AE%B6.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E6%83%8A%E8%AE%B6.webp",
+      "template": true
+    },
+    {
+      "characterId": "金发大小姐",
+      "expression": "搞怪",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E6%90%9E%E6%80%AA.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E6%90%9E%E6%80%AA.webp",
+      "template": true
+    },
+    {
+      "characterId": "金发大小姐",
+      "expression": "生气",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E7%94%9F%E6%B0%94.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E7%94%9F%E6%B0%94.webp",
+      "template": true
+    },
+    {
+      "characterId": "金发大小姐",
+      "expression": "难过",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E9%9A%BE%E8%BF%87.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E9%9A%BE%E8%BF%87.webp",
+      "template": true
+    },
+    {
+      "characterId": "金发大小姐",
+      "expression": "默认",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%87%91%E5%8F%91%E5%A4%A7%E5%B0%8F%E5%A7%90_%E9%BB%98%E8%AE%A4.webp",
+      "template": true
+    },
+    {
+      "characterId": "银发冷学姐",
+      "expression": "嘲讽",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E5%98%B2%E8%AE%BD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E5%98%B2%E8%AE%BD.webp",
+      "template": true
+    },
+    {
+      "characterId": "银发冷学姐",
+      "expression": "大笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E5%A4%A7%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E5%A4%A7%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "银发冷学姐",
+      "expression": "害羞",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E5%AE%B3%E7%BE%9E.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E5%AE%B3%E7%BE%9E.webp",
+      "template": true
+    },
+    {
+      "characterId": "银发冷学姐",
+      "expression": "微笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E5%BE%AE%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E5%BE%AE%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "银发冷学姐",
+      "expression": "思考",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E6%80%9D%E8%80%83.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E6%80%9D%E8%80%83.webp",
+      "template": true
+    },
+    {
+      "characterId": "银发冷学姐",
+      "expression": "惊讶",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E6%83%8A%E8%AE%B6.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E6%83%8A%E8%AE%B6.webp",
+      "template": true
+    },
+    {
+      "characterId": "银发冷学姐",
+      "expression": "搞怪",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E6%90%9E%E6%80%AA.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E6%90%9E%E6%80%AA.webp",
+      "template": true
+    },
+    {
+      "characterId": "银发冷学姐",
+      "expression": "生气",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E7%94%9F%E6%B0%94.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E7%94%9F%E6%B0%94.webp",
+      "template": true
+    },
+    {
+      "characterId": "银发冷学姐",
+      "expression": "难过",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E9%9A%BE%E8%BF%87.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E9%9A%BE%E8%BF%87.webp",
+      "template": true
+    },
+    {
+      "characterId": "银发冷学姐",
+      "expression": "默认",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%93%B6%E5%8F%91%E5%86%B7%E5%AD%A6%E5%A7%90_%E9%BB%98%E8%AE%A4.webp",
+      "template": true
+    },
+    {
+      "characterId": "阳光男同学",
+      "expression": "嘲讽",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E5%98%B2%E8%AE%BD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E5%98%B2%E8%AE%BD.webp",
+      "template": true
+    },
+    {
+      "characterId": "阳光男同学",
+      "expression": "大笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E5%A4%A7%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E5%A4%A7%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "阳光男同学",
+      "expression": "害羞",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E5%AE%B3%E7%BE%9E.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E5%AE%B3%E7%BE%9E.webp",
+      "template": true
+    },
+    {
+      "characterId": "阳光男同学",
+      "expression": "微笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E5%BE%AE%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E5%BE%AE%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "阳光男同学",
+      "expression": "思考",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E6%80%9D%E8%80%83.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E6%80%9D%E8%80%83.webp",
+      "template": true
+    },
+    {
+      "characterId": "阳光男同学",
+      "expression": "惊讶",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E6%83%8A%E8%AE%B6.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E6%83%8A%E8%AE%B6.webp",
+      "template": true
+    },
+    {
+      "characterId": "阳光男同学",
+      "expression": "搞怪",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E6%90%9E%E6%80%AA.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E6%90%9E%E6%80%AA.webp",
+      "template": true
+    },
+    {
+      "characterId": "阳光男同学",
+      "expression": "生气",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E7%94%9F%E6%B0%94.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E7%94%9F%E6%B0%94.webp",
+      "template": true
+    },
+    {
+      "characterId": "阳光男同学",
+      "expression": "难过",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E9%9A%BE%E8%BF%87.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E9%9A%BE%E8%BF%87.webp",
+      "template": true
+    },
+    {
+      "characterId": "阳光男同学",
+      "expression": "默认",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%98%B3%E5%85%89%E7%94%B7%E5%90%8C%E5%AD%A6_%E9%BB%98%E8%AE%A4.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑发学生会长",
+      "expression": "嘲讽",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E5%98%B2%E8%AE%BD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E5%98%B2%E8%AE%BD.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑发学生会长",
+      "expression": "大笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E5%A4%A7%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E5%A4%A7%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑发学生会长",
+      "expression": "害羞",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E5%AE%B3%E7%BE%9E.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E5%AE%B3%E7%BE%9E.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑发学生会长",
+      "expression": "微笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E5%BE%AE%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E5%BE%AE%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑发学生会长",
+      "expression": "思考",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E6%80%9D%E8%80%83.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E6%80%9D%E8%80%83.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑发学生会长",
+      "expression": "惊讶",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E6%83%8A%E8%AE%B6.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E6%83%8A%E8%AE%B6.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑发学生会长",
+      "expression": "搞怪",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E6%90%9E%E6%80%AA.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E6%90%9E%E6%80%AA.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑发学生会长",
+      "expression": "生气",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E7%94%9F%E6%B0%94.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E7%94%9F%E6%B0%94.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑发学生会长",
+      "expression": "难过",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E9%9A%BE%E8%BF%87.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E9%9A%BE%E8%BF%87.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑发学生会长",
+      "expression": "默认",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E5%8F%91%E5%AD%A6%E7%94%9F%E4%BC%9A%E9%95%BF_%E9%BB%98%E8%AE%A4.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑短发运动少女",
+      "expression": "嘲讽",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E5%98%B2%E8%AE%BD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E5%98%B2%E8%AE%BD.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑短发运动少女",
+      "expression": "大笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E5%A4%A7%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E5%A4%A7%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑短发运动少女",
+      "expression": "害羞",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E5%AE%B3%E7%BE%9E.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E5%AE%B3%E7%BE%9E.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑短发运动少女",
+      "expression": "微笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E5%BE%AE%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E5%BE%AE%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑短发运动少女",
+      "expression": "思考",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E6%80%9D%E8%80%83.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E6%80%9D%E8%80%83.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑短发运动少女",
+      "expression": "惊讶",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E6%83%8A%E8%AE%B6.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E6%83%8A%E8%AE%B6.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑短发运动少女",
+      "expression": "搞怪",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E6%90%9E%E6%80%AA.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E6%90%9E%E6%80%AA.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑短发运动少女",
+      "expression": "生气",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E7%94%9F%E6%B0%94.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E7%94%9F%E6%B0%94.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑短发运动少女",
+      "expression": "难过",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E9%9A%BE%E8%BF%87.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E9%9A%BE%E8%BF%87.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑短发运动少女",
+      "expression": "默认",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E7%9F%AD%E5%8F%91%E8%BF%90%E5%8A%A8%E5%B0%91%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑长直少女",
+      "expression": "嘲讽",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E5%98%B2%E8%AE%BD.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E5%98%B2%E8%AE%BD.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑长直少女",
+      "expression": "大笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E5%A4%A7%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E5%A4%A7%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑长直少女",
+      "expression": "害羞",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E5%AE%B3%E7%BE%9E.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E5%AE%B3%E7%BE%9E.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑长直少女",
+      "expression": "微笑",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E5%BE%AE%E7%AC%91.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E5%BE%AE%E7%AC%91.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑长直少女",
+      "expression": "思考",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E6%80%9D%E8%80%83.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E6%80%9D%E8%80%83.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑长直少女",
+      "expression": "惊讶",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E6%83%8A%E8%AE%B6.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E6%83%8A%E8%AE%B6.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑长直少女",
+      "expression": "搞怪",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E6%90%9E%E6%80%AA.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E6%90%9E%E6%80%AA.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑长直少女",
+      "expression": "生气",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E7%94%9F%E6%B0%94.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E7%94%9F%E6%B0%94.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑长直少女",
+      "expression": "难过",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E9%9A%BE%E8%BF%87.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E9%9A%BE%E8%BF%87.webp",
+      "template": true
+    },
+    {
+      "characterId": "黑长直少女",
+      "expression": "默认",
+      "url": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprites/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
+      "thumb": "https://cdn.jsdelivr.net/gh/bigmalove/galgame-bg-jp@v1.3.0/sprite-thumbs/%E9%BB%91%E9%95%BF%E7%9B%B4%E5%B0%91%E5%A5%B3_%E9%BB%98%E8%AE%A4.webp",
+      "template": true
     }
   ]
 }
